@@ -1,0 +1,7 @@
+.env
+.venv/
+__pycache__/
+*.pyc
+*.json
+!backend/scripts/seed_products.json
+node_modules/
